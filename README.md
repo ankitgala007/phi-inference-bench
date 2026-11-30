@@ -39,6 +39,7 @@ modal run bench.py --skip-download --only 1   # one variant
 
 ## Roadmap
 
+- Megakernel decode study: compare single-kernel decode (MegaBake, Mirage Persistent Kernel) against CUDA graphs plus fused kernels (vLLM, SGLang) on the same small models on Hopper GPUs, with per-phase timing to show where launch overhead, barriers and memory traffic go.
 - More runtimes on the same models and settings: vLLM and SGLang next to ONNX Runtime GenAI.
 - More models: Phi-4-mini (FP16 once published), Llama-3.2, Qwen3 and Gemma small models.
 - More hardware and formats: L4, A100 and H100; FP16, INT8, FP8 and INT4 (AWQ, GPTQ, round-to-nearest), with correctness checks against FP16 references.
